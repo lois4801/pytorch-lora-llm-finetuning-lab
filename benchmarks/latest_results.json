@@ -1,0 +1,124 @@
+{
+  "checkpoints": {
+    "adapter_plus_config_bytes": 18555,
+    "adapter_size_ratio": 0.083077,
+    "disk_savings_percent": 91.692337,
+    "full_model_bytes": 223348
+  },
+  "device": "cpu",
+  "distillation": {
+    "alpha": 0.7,
+    "student_distilled": {
+      "loss": 0.009167,
+      "perplexity": 1.009209
+    },
+    "student_hard_label_baseline": {
+      "loss": 0.031147,
+      "perplexity": 1.031637
+    },
+    "student_parameters": 12384,
+    "teacher": {
+      "loss": 0.005847,
+      "perplexity": 1.005864
+    },
+    "teacher_parameters": 127424,
+    "temperature": 2.0
+  },
+  "lora": {
+    "adapter_reload_perplexity": 5.793097,
+    "after": {
+      "loss": 1.756667,
+      "perplexity": 5.793097
+    },
+    "alpha": 8.0,
+    "before": {
+      "loss": 8.807829,
+      "perplexity": 6686.38511
+    },
+    "history_tail": {
+      "grad_norm": 0.453099,
+      "loss": 1.761643,
+      "lr": 1.049e-05,
+      "step": 219
+    },
+    "injected_modules": [
+      "blocks.0.attn.q_proj",
+      "blocks.0.attn.k_proj",
+      "blocks.0.attn.v_proj",
+      "blocks.0.attn.o_proj",
+      "blocks.1.attn.q_proj",
+      "blocks.1.attn.k_proj",
+      "blocks.1.attn.v_proj",
+      "blocks.1.attn.o_proj"
+    ],
+    "loss_reduction": 7.051162,
+    "loss_reduction_percent": 80.055619,
+    "merge_max_abs_diff": 3.635883331298828e-06,
+    "parameters": {
+      "frozen_parameters": 49392,
+      "parameter_reduction_percent": 94.144556,
+      "total_parameters": 52464,
+      "trainable_parameters": 3072,
+      "trainable_percent": 5.855444
+    },
+    "rank": 4,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "unmerge_restore_max_abs_diff": 2.86102294921875e-06
+  },
+  "merge_latency": {
+    "merge_latency_speedup": 1.240834,
+    "merged_forward_ms": 1.393696,
+    "repeats": 40,
+    "unmerged_forward_ms": 1.729346
+  },
+  "qlora_int8": {
+    "after": {
+      "loss": 0.577184,
+      "perplexity": 1.781017
+    },
+    "before": {
+      "loss": 8.80796,
+      "perplexity": 6687.261955
+    },
+    "history_tail": {
+      "grad_norm": 0.530217,
+      "loss": 0.578691,
+      "lr": 1.049e-05,
+      "step": 219
+    },
+    "injected_modules": [
+      "blocks.0.attn.q_proj",
+      "blocks.0.attn.k_proj",
+      "blocks.0.attn.v_proj",
+      "blocks.0.attn.o_proj",
+      "blocks.1.attn.q_proj",
+      "blocks.1.attn.k_proj",
+      "blocks.1.attn.v_proj",
+      "blocks.1.attn.o_proj"
+    ],
+    "loss_reduction": 8.230776,
+    "parameters": {
+      "frozen_parameters": 30960,
+      "parameter_reduction_percent": 90.973202,
+      "total_parameters": 34032,
+      "trainable_parameters": 3072,
+      "trainable_percent": 9.026798
+    },
+    "quantized_base_weights": 18432
+  },
+  "seed": 7,
+  "task": {
+    "name": "modular_arithmetic_language_shift",
+    "provenance": "deterministic_synthetic",
+    "sequence_length": 16,
+    "source_step": 1,
+    "target_step": 3,
+    "vocab_size": 32
+  },
+  "torch_version": "2.16.0+cpu"
+}
