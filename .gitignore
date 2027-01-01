@@ -1,0 +1,14 @@
+*$py.class
+*.egg-info/
+*.py[cod]
+.DS_Store
+.coverage
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.venv/
+__pycache__/
+build/
+dist/
+htmlcov/
+venv/
